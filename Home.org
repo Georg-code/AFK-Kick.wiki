@@ -1,9 +1,11 @@
+
 # AFK-Kick Wiki
 
 Welcome to the AFK Kick Wiki, this is not a big Wiki, only the configuration is explained
 
 
-=Config:
+```yml
+Config:
   # Welcome to the Config!
   # Here you can configure everything! You will find a short explanation for each setting.
   # If you find bugs or have ideas, feel free to open an issue on Github.
@@ -62,7 +64,8 @@ Welcome to the AFK Kick Wiki, this is not a big Wiki, only the configuration is 
 
   # Obfuscated = §k    | Underline = §n
   # Bold = §l          | Italic = §o
-  # Strikethrough = §m | Reset all = §r=
+  # Strikethrough = §m | Reset all = §r
+```
 
 
 
