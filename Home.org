@@ -2,7 +2,7 @@
 
 Welcome to the AFK Kick Wiki, this is not a big Wiki, only the configuration is explained
 
-=
+==
 Config:
   # Welcome to the Config!
   # Here you can configure everything! You will find a short explanation for each setting.
@@ -68,6 +68,6 @@ Config:
 
 
 
-=
+==
 
 
